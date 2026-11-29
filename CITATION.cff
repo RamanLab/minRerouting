@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "minRerouting"
+type: software
+abstract: "Find the reactions a cell relies on to reroute metabolism when one member of a synthetic lethal pair is lost, revealing hidden links between pathways."
+authors:
+  - given-names: "Sowmya Manojna"
+    family-names: "Narasimha"
+  - given-names: "Tanisha"
+    family-names: "Malpani"
+  - given-names: "Omkar S."
+    family-names: "Mohite"
+  - given-names: "J. Saketha"
+    family-names: "Nath"
+  - given-names: "Karthik"
+    family-names: "Raman"
+repository-code: "https://github.com/RamanLab/minRerouting"
+url: "https://ramanlab.github.io/software/minrerouting/"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Understanding flux switching in metabolic networks through an analysis of synthetic lethals"
+  authors:
+    - given-names: "Sowmya Manojna"
+      family-names: "Narasimha"
+    - given-names: "Tanisha"
+      family-names: "Malpani"
+    - given-names: "Omkar S."
+      family-names: "Mohite"
+    - given-names: "J. Saketha"
+      family-names: "Nath"
+    - given-names: "Karthik"
+      family-names: "Raman"
+  journal: "npj Systems Biology and Applications"
+  year: 2024
+  volume: "10"
+  start: "104"
+  doi: "10.1038/s41540-024-00426-5"
+
