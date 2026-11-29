@@ -1,4 +1,6 @@
 # minRerouting
+
+[![Paper](https://img.shields.io/badge/npj_Systems_Biology_and_Applications-10.1038%2Fs41540--024--00426--5-2ea44f)](https://doi.org/10.1038/s41540-024-00426-5) [![Project page](https://img.shields.io/badge/Project_page-ramanlab.github.io-ee2128)](https://ramanlab.github.io/software/minrerouting/) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 Package to understand the compensatory mechanisms performing similar metabolic functions through analysis of Synthetic Lethals
 
 # Alternate Routes in Networks
@@ -66,3 +68,30 @@ Here we explain the example of some of the models of pathogenic organims downloa
 	```Matlab
 	psl_rsl_analysis(model_names, path_to_models)
 	```
+
+## Citation
+
+If you use minRerouting in your work, please cite:
+
+> Sowmya Manojna Narasimha, Tanisha Malpani, Omkar S. Mohite, J. Saketha Nath, Karthik Raman (2024). Understanding flux switching in metabolic networks through an analysis of synthetic lethals. *npj Systems Biology and Applications* **10**:104. [doi:10.1038/s41540-024-00426-5](https://doi.org/10.1038/s41540-024-00426-5)
+
+```bibtex
+@article{Narasimha2024Understanding,
+  author  = {Sowmya Manojna Narasimha and Tanisha Malpani and Omkar S. Mohite and J. Saketha Nath and Karthik Raman},
+  title   = {Understanding flux switching in metabolic networks through an analysis of synthetic lethals},
+  journal = {npj Systems Biology and Applications},
+  year    = {2024},
+  volume  = {10},
+  pages   = {104},
+  doi     = {10.1038/s41540-024-00426-5}
+}
+```
+
+## Learn more
+
+- **Project page:** [ramanlab.github.io/software/minrerouting](https://ramanlab.github.io/software/minrerouting/): an overview, how others have used it, and related publications
+- **Lab:** [Computational Systems Biology Lab, IIT Madras](https://ramanlab.github.io/)
+
+## License
+
+Released under the [MIT License](LICENSE).
